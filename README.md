@@ -1,6 +1,6 @@
-# 🧭 Multi-source Agentic RAG
+# 🧭 MediAgent
 
-An **agentic RAG system** built with [LangGraph](https://github.com/langchain-ai/langgraph) that doesn't just retrieve-and-generate — it **decides where to look, judges its own evidence, and corrects itself** before answering.
+An **MediAgent-agentic RAG system** built with [LangGraph](https://github.com/langchain-ai/langgraph) that doesn't just retrieve-and-generate — it **decides where to look, judges its own evidence, and corrects itself** before answering.
 
 **100% open source. No API keys. Runs fully local on CPU.**
 
@@ -48,8 +48,7 @@ Requirements: Python **3.10+** and [Ollama](https://ollama.com/download).
 ollama pull qwen2.5:3b
 
 # 2. Install
-git clone https://github.com/Slahnia/agentic-rag.git
-cd agentic-rag
+clone repo
 python -m venv .venv && .venv\Scripts\activate    # Windows
 pip install -e ".[ui,eval,dev]"
 
